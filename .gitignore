@@ -1,0 +1,11 @@
+# Ignorar a pasta de dados inteira
+data/
+
+# Ignorar o ambiente virtual
+.venv/
+
+# Ignorar arquivos de cache do Python
+__pycache__/
+
+# Ignorar arquivos específicos do macOS
+.DS_Store
