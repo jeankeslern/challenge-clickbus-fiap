@@ -9,3 +9,6 @@ __pycache__/
 
 # Ignorar arquivos específicos do macOS
 .DS_Store
+
+# Ignorar arquivos específicos do macOS
+data/01_raw/df_t.csv
